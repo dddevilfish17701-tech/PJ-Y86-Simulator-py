@@ -1,0 +1,35 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "① 逐周期演示 abs-asum-cmov（F5 默认）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/demo_run.py",
+      "args": ["test/abs-asum-cmov.yo"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "② 运行全部自动测试（21/21）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/test.py",
+      "args": ["--bin", "python cpu.py"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "③ 演示递归 asumr（备选）",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/demo_run.py",
+      "args": ["test/asumr.yo"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
